@@ -12,9 +12,9 @@ This repo holds my projects, dashboard audits and what I learned from each one.
 
 ### [Excel Audit: Why did target achievement show 3,964.72%?](excel/target-achievement-audit/)
 
-A PivotTable showed a **3,964.72%** target achievement, which wasn't believable. I traced it to a common
+A PivotTable showed a **3,964.72%** target achievement, which prompted me to check the calculation. I traced it to a common
 aggregation mistake: the Grand Total **added up row-level percentages** instead of dividing total
-sales by total target. After I rebuilt the calculation as a DAX measure, the real figure was **178.6%**.
+sales by total target. After I rebuilt the calculation as a DAX measure, the real figure was **178.59%**.
 
 **Skills shown:** PivotTables · Data Model / DAX · aggregation logic · checking numbers · business interpretation
 
@@ -49,7 +49,7 @@ sales by total target. After I rebuilt the calculation as a DAX measure, the rea
 | 4 | Python: pandas, EDA, visualisation | Upcoming |
 | 5 | End-to-end portfolio projects | Upcoming |
 
-I post my daily progress on LinkedIn as a *"learning in public"* series.
+I share my learning progress on LinkedIn.
 
 ---
 
@@ -65,3 +65,4 @@ I post my daily progress on LinkedIn as a *"learning in public"* series.
 ## Contact
 
 - GitHub: [@mayanksinghkandari](https://github.com/mayanksinghkandari)
+- LinkedIn: [Mayank Singh Kandari](https://www.linkedin.com/in/mayanksinghkandari/)
